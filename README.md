@@ -1,6 +1,6 @@
 # User Patience Test
 
-> English version | 🇵🇱 [Zobacz wersję po polsku](README.pl.md)
+>  🇬🇧 English version | 🇵🇱 [Zobacz polska wersję](README.pl.md)
 
 ## Authors
 - Filip Gumiński ([@Fifikula](https://github.com/Fifikula))
