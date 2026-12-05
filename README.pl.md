@@ -3,7 +3,7 @@
 > 🇵🇱 Wersja polska | 🇬🇧 [See the English version](README.md)
 
 ## Autorzy
-- Filip Gumiński ([@Fifikula](https://github.com/Fifikula))
+- Filip Gumiński ([@Filip-Guminski](https://github.com/Filip-Guminski))
 - Kacper Kozłowski ([@KacperK2003](https://github.com/KacperK2003))
 - Adam Rachuba ([@rachu033](https://github.com/rachu033))
 
